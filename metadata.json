@@ -1,0 +1,5 @@
+{
+  "name": "InstaZoop",
+  "description": "On-Demand Services Platform connecting users, providers, and workers.",
+  "requestFramePermissions": ["geolocation"]
+}
